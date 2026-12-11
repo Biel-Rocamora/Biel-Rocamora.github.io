@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Projectes, habilitats i formació de Biel Rocamora Perulles.">
+<title>Biel Rocamora Perulles · Portafolis</title>
+<link rel="stylesheet" href="./css/styles.css">
+<script src="./js/main.js" defer></script>
+</head>
+<body>
+<div id="portfolio">
+<a class="skip" href="#projectes">Salta al contingut</a>
+<header><div class="bar wrap">
+  <a class="brand" href="#projectes"><span class="monogram" aria-hidden="true">br</span>Biel Rocamora <span class="surname">Perulles</span></a>
+  <nav aria-label="Navegació"><a href="#projectes">Projectes</a><a href="#habilitats">Habilitats</a><a href="#trajectoria">Trajectòria</a><button type="button" class="cv-button" data-open-cv aria-haspopup="dialog" hidden>Currículum</button></nav>
+</div></header>
+<main class="wrap">
+<section class="work" id="projectes" aria-labelledby="projects-title">
+  <div class="section-head"><h1 id="projects-title">Projectes</h1>
+    <div class="filters" id="filters" role="group" aria-label="Filtra els projectes" hidden><button type="button" data-filter="tots" aria-pressed="true">Tots</button><button type="button" data-filter="android" aria-pressed="false">Android</button><button type="button" data-filter="web" aria-pressed="false">Web</button></div>
+  </div>
+  <p id="results" class="sr" role="status">2 projectes visibles.</p>
+  <article class="project" data-category="android">
+    <div class="project-copy"><div class="meta"><span>Android</span><span>Projecte en equip</span></div>
+      <h2><span>Compra</span><span>Compartida<i>.</i></span></h2>
+      <p class="description">Una app per preparar la llista de la compra entre diverses persones.</p>
+      <a class="repo" href="https://github.com/Biel-Rocamora/CompraCompartida" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="7" cy="5" r="2"/><circle cx="7" cy="19" r="2"/><circle cx="18" cy="6" r="2"/><path d="M7 7v10m11-9v1c0 4-5 5-11 5"/></svg>Veure el repositori<span class="sr"> a GitHub, pestanya nova</span></a>
+    </div>
+    <figure class="cover">
+      <div class="phone" aria-hidden="true"><div class="screen">
+        <div class="phone-top"><span>9:41</span><div class="island"></div><span>▰</span></div>
+        <div class="app-nav">CompraCompartida<div class="avatars"><b>B</b><b>M</b></div></div>
+        <h3>La nostra compra</h3><p>4 productes · 1 completat</p>
+        <div class="grocery done"><span class="check">✓</span>Pa<small>1 u.</small></div>
+        <div class="grocery"><span class="check"></span>Pomes<small>1 kg</small></div>
+        <div class="grocery"><span class="check"></span>Llet<small>2 u.</small></div>
+        <div class="grocery"><span class="check"></span>Pasta<small>1 u.</small></div>
+        <div class="add-item">＋ Afegir un producte</div>
+      </div></div>
+      <figcaption class="cover-caption">Proposta visual de la interfície</figcaption>
+    </figure>
+  </article>
+<article class="project fitness" data-category="android">
+    <div class="project-copy"><div class="meta"><span>Android</span><span>Kotlin</span></div>
+      <h2><span>AppFitness<i>.</i></span></h2>
+      <p class="description">Aplicació Android de fitness amb càlcul de l’índex de massa corporal, desenvolupada amb Kotlin.</p>
+      <a class="repo" href="https://github.com/Biel-Rocamora/AppFitness" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="7" cy="5" r="2"/><circle cx="7" cy="19" r="2"/><circle cx="18" cy="6" r="2"/><path d="M7 7v10m11-9v1c0 4-5 5-11 5"/></svg>Veure el repositori<span class="sr"> a GitHub, pestanya nova</span></a>
+    </div>
+    <figure class="cover">
+      <div class="phone" aria-hidden="true"><div class="screen">
+        <div class="phone-top"><span>9:41</span><div class="island"></div><span>▰</span></div>
+        <div class="app-nav">AppFitness<span class="fitness-monogram">F</span></div>
+        <h3>El teu IMC</h3><p>Exemple de càlcul</p>
+        <div class="fitness-value"><strong>24,49</strong><span>Índex de massa corporal</span></div>
+        <div class="grocery">Pes<small>75 kg</small></div>
+        <div class="grocery">Alçada<small>175 cm</small></div>
+        <div class="add-item">Calcular IMC</div>
+      </div></div>
+      <figcaption class="cover-caption">Proposta visual de la interfície</figcaption>
+    </figure>
+  </article>
+  <div id="empty" class="empty" hidden><h2>Encara no hi ha projectes web.</h2><button id="reset" type="button">Veure tots els projectes</button></div>
+</section>
+<section class="block" id="habilitats" aria-labelledby="skills-title">
+  <div class="section-head"><h2 id="skills-title">Habilitats</h2><p class="hint" id="hint" hidden>Explora les icones amb el cursor, el tabulador o un toc.</p></div>
+  <div class="toolkit" id="toolkit"><div>
+    <div class="keys" id="keys" role="group" aria-label="Habilitats principals" hidden></div>
+    <details class="more" id="more" hidden><summary>Més tecnologies i eines</summary><div class="keys" id="extra" role="group" aria-label="Altres habilitats"></div></details>
+  </div><div class="inspector" id="inspector" aria-live="polite" aria-atomic="true" hidden><span class="level" id="level"></span><h3 id="tech"></h3><p id="detail"></p></div></div>
+  <dl id="skills" class="fallback"><div><dt><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M17 2c5 4-6 6-2 10m-3-7c2 2-3 4-1 7" fill="none" stroke="#a9472a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M7 14c3 2 12 2 15 0l-2 8c-3 2-8 2-11-1z" fill="#277993" stroke="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M22 15c7-2 6 6-1 6M6 25c5 3 16 3 20 0" fill="none" stroke="#277993" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Java</span> <small>Bàsic</small></dt><dd>Classes, mètodes i fitxers. En una pràctica vaig fer servir AES per xifrar i desxifrar un arxiu.</dd></div>
+<div><dt><svg viewBox="0 0 32 32" aria-hidden="true"><ellipse cx="16" cy="16" rx="15" ry="10" fill="#686a99"/><text x="16" y="21" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-weight="bold" font-size="12">php</text></svg><span>PHP</span> <small>Bàsic</small></dt><dd>Estic aprenent a recollir al servidor les dades que arriben d’un formulari.</dd></div>
+<div><dt><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 2h26l-2 24-11 4-11-4z" fill="#c95728" stroke="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><text x="16" y="21" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-weight="bold" font-size="14">5</text></svg><span>HTML</span> <small>Bàsic</small></dt><dd>Dono estructura a una pàgina amb títols, seccions, llistes i enllaços.</dd></div>
+<div><dt><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 2h26l-2 24-11 4-11-4z" fill="#296e9e" stroke="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><text x="16" y="21" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-weight="bold" font-size="14">3</text></svg><span>CSS</span> <small>Bàsic</small></dt><dd>Amb Grid i Flexbox distribueixo el contingut i ajusto la pàgina a pantalles petites.</dd></div>
+<div><dt><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="2" width="28" height="28" rx="4" fill="#edca52"/><text x="16" y="21" text-anchor="middle" fill="#242926" font-family="Arial,sans-serif" font-weight="bold" font-size="14">JS</text></svg><span>JavaScript</span> <small>En pràctica</small></dt><dd>Relaciono una acció amb un canvi a la pantalla, com quan tries un filtre d’aquest portafolis.</dd></div>
+<div><dt><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="2" width="28" height="28" rx="4" fill="#e1e3d8"/><text x="16" y="21" text-anchor="middle" fill="#293b35" font-family="Arial,sans-serif" font-weight="bold" font-size="14">{}</text></svg><span>JSON</span> <small>En pràctica</small></dt><dd>Llegeixo objectes i llistes, i localitzo el valor que correspon a cada clau.</dd></div>
+<div><dt><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 3h26L15 16l14 13H3z" fill="#8554b2" stroke="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M3 3h15L3 18z" fill="#4f86b8" stroke="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M19 3h10L3 29V19z" fill="#c4668b" stroke="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Kotlin</span> <small>Primers passos</small></dt><dd>He treballat amb variables, classes senzilles i operacions sobre llistes.</dd></div>
+<div><dt><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="2" width="28" height="28" rx="4" fill="#276599"/><path d="M23 7c2 3 3 7 2 11 2 2 2 4 2 6-2-2-4-3-6-2-5 2-10-1-14-6 3 2 7 3 10 2-5-3-8-7-10-10 4 3 7 6 12 8-4-4-6-7-8-10 4 4 8 7 12 9 1-3 0-5 0-8z" fill="white" stroke="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>SwiftUI</span> <small>Primers passos</small></dt><dd>Estic descobrint com combinar textos i piles per construir una primera vista.</dd></div>
+<div><dt><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2h6l3 3v8H14v3H6V9h6V5l2-3z" fill="#34759a" stroke="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M16 30h-6l-3-3v-8h11v-3h8v7h-6v4l-2 3z" fill="#d6ae35" stroke="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="16" cy="6" r="1.1" fill="white"/><circle cx="17" cy="26" r="1.1" fill="white"/></svg><span>Python</span> <small>Bàsic</small></dt><dd>Tinc una base de sintaxi i practico amb petits exercicis de lògica.</dd></div>
+<div><dt><svg viewBox="0 0 32 32" aria-hidden="true"><ellipse cx="16" cy="7" rx="10" ry="4" fill="none" stroke="#26738b" stroke-width="2"/><path d="M6 7v16c0 5 20 5 20 0V7M6 15c0 5 20 5 20 0" fill="none" stroke="#26738b" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>MySQL</span> <small>Bàsic</small></dt><dd>Practico consultes senzilles per seleccionar i filtrar registres d’una taula.</dd></div>
+<div><dt><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="13" fill="#276879"/><text x="16" y="21" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-weight="bold" font-size="19">W</text></svg><span>WordPress</span> <small>Intermedi</small></dt><dd>Em sé orientar pel tauler d’administració per editar pàgines i organitzar continguts.</dd></div>
+<div><dt><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="2" width="28" height="28" rx="4" fill="#69425f"/><text x="16" y="21" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-weight="bold" font-size="14">Ps</text></svg><span>PrestaShop</span> <small>Intermedi</small></dt><dd>Sé moure’m pel panell d’una botiga i treballar amb les fitxes de producte del catàleg.</dd></div>
+<div><dt><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M23 3l7 3v20l-7 3-13-10-6 5-3-2 7-7-7-6 3-2 6 5zm0 7-8 6 8 6z" fill="#207da6" stroke="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Visual Studio Code</span> <small>Eina habitual</small></dt><dd>És un dels editors que faig servir per escriure i revisar codi.</dd></div>
+<div><dt><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="12" fill="#453e69"/><path d="M3 13h25M4 17h23M6 21h19" fill="none" stroke="#e7c77b" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Eclipse IDE</span> <small>Eina de treball</small></dt><dd>L’he utilitzat com a entorn de desenvolupament en exercicis de programació.</dd></div>
+<div><dt><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 1l15 15-15 15L1 16z" fill="#bd4e32" stroke="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 9l8 7m-6-5v11" fill="none" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="14" cy="21" r="2" fill="#fff"/><circle cx="20" cy="16" r="2" fill="#fff"/></svg><span>Git</span> <small>En pràctica</small></dt><dd>A CompraCompartida vam utilitzar branques per provar els canvis abans d’integrar-los.</dd></div>
+<div><dt><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2l13 7v14l-13 7-13-7V9z" fill="#47755f" stroke="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M6 10l10 6 10-6m-10 6v11" fill="none" stroke="#e6efe1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Jetpack Compose</span> <small>Primers passos</small></dt><dd>He fet exercicis amb columnes, textos i controls com el Slider per entendre les pantalles Android.</dd></div></dl>
+</section>
+<section class="block" id="trajectoria" aria-labelledby="career-title">
+  <div class="section-head"><h2 id="career-title">Trajectòria</h2></div>
+  <div class="career"><section id="education"><h3>Formació</h3><div class="row"><span>2025 – actualitat</span><h4>Desenvolupament d’Aplicacions Multiplataforma</h4><p>CFGS · Institut Baix Camp</p></div>
+<div class="row"><span>2023 – 2025</span><h4>Sistemes Microinformàtics i Xarxes</h4><p>CFGM · Col·legi Maria Rosa Molas</p></div></section>
+  <!-- EDITA L’EXPERIÈNCIA AQUÍ. El currículum recull aquestes mateixes entrades. -->
+  <section id="experience"><h3>Experiència</h3><div class="row"><span>Des. 2023 – abr. 2024</span><h4>Pràctiques de formació en centres de treball</h4><p>Trans-mat Rocamora</p></div>
+<div class="row"><span>Unes 60 hores</span><h4>Ajudant de cambrer</h4><p>Restaurant Íntim – Espai Cingles Blaus · Jornada parcial</p></div></section></div>
+  <div class="tail"><div><h3>Idiomes</h3><p>Català i castellà nadius. Anglès B1.</p></div><div><h3>Dades personals</h3><p>Cornudella de Montsant · Vehicle propi</p></div></div>
+  <details class="more"><summary>Certificats</summary><p>Encara no s’hi ha afegit cap certificat.</p></details>
+</section>
+</main>
+<footer><div class="footer wrap"><span>Biel Rocamora Perulles</span><a href="#projectes">Torna a l’inici</a></div></footer>
+</div>
+<dialog id="cv" aria-labelledby="cv-name">
+  <div class="dialog-bar"><button id="print-cv" type="button">Imprimeix / Desa en PDF</button><button id="close-cv" type="button">Tanca</button></div>
+  <article class="cv-sheet"><h2 id="cv-name">Biel Rocamora Perulles</h2>
+    <p class="role">Estudiant de Desenvolupament d’Aplicacions Multiplataforma</p>
+    <p class="contact">Cornudella de Montsant · <a href="mailto:rocamorabiel@gmail.com">rocamorabiel@gmail.com</a></p>
+    <section id="cv-education"></section>
+    <section><h3>Projectes</h3><p><strong>CompraCompartida</strong></p><p>Aplicació Android per compartir la llista de la compra. Treball en equip amb Git i branques per provar els canvis abans d’integrar-los.</p><p><a href="https://github.com/Biel-Rocamora/CompraCompartida" target="_blank" rel="noopener noreferrer">Repositori a GitHub</a></p><div class="cv-project"><p><strong>AppFitness</strong></p><p>Aplicació Android desenvolupada amb Kotlin. Càlcul de l’índex de massa corporal i proves del càlcul amb JUnit.</p><p><a href="https://github.com/Biel-Rocamora/AppFitness" target="_blank" rel="noopener noreferrer">Repositori d’AppFitness a GitHub</a></p></div></section>
+    <section id="cv-experience"></section>
+    <section><h3>Habilitats tècniques</h3><p>Base de Java, Python, PHP, MySQL, HTML i CSS. Pràctica amb JavaScript i JSON. Nivell intermedi de WordPress i PrestaShop. Visual Studio Code, Eclipse IDE i Git. Primers passos amb Kotlin, Jetpack Compose i SwiftUI.</p></section>
+    <section><h3>Idiomes i mobilitat</h3><p>Català i castellà nadius. Anglès B1. Vehicle propi.</p></section>
+  </article>
+</dialog>
+
+</body>
+</html>
